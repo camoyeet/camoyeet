@@ -1,16 +1,36 @@
-## Hi there 👋
+## Hi, I'm camoyeet! 👋
 
-<!--
-**camoyeet/camoyeet** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Crafting small web tools, micro-SaaS experiments, and automation scripts. Based in Singapore.
 
-Here are some ideas to get you started:
+<table>
+<tr>
+<td valign="top" width="55%">
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🌱 Learning Python
+- 🌍 Based in Singapore
+- 🎯 This year's goal: ship something every month
+- 📫 How to reach me: **@camoyeet** on GitHub
+
+<img src="https://img.shields.io/badge/Python-58a6ff?style=for-the-badge&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/FastAPI-58a6ff?style=for-the-badge&logoColor=white" alt="FastAPI" /> <img src="https://img.shields.io/badge/TypeScript-58a6ff?style=for-the-badge&logoColor=white" alt="TypeScript" /> <img src="https://img.shields.io/badge/React-58a6ff?style=for-the-badge&logoColor=white" alt="React" />
+
+</td>
+<td valign="top" width="45%">
+
+<img width="99%" src="https://github-readme-activity-graph.vercel.app/graph?username=camoyeet&hide_border=true&theme=minimal" alt="Contribution graph" />
+
+<img width="41%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=camoyeet&layout=compact&langs_count=8&hide_border=true&theme=ayu" alt="Top languages" />
+
+</td>
+</tr>
+</table>
+
+**Currently**
+
+- 🧪 breaking my own side project on purpose
+- 🌙 usually pushing commits late at night
+
+---
+
+<a href="https://github.com/camoyeet"><img src="https://img.shields.io/badge/GitHub-@camoyeet-58a6ff?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a> <img src="https://img.shields.io/github/followers/camoyeet?label=Followers&style=social" alt="Followers" />
+
+<sub>Reach me on GitHub — @camoyeet. Say hi if you like.</sub>
